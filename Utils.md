@@ -2,11 +2,13 @@
 
 Helper blocks that feed the [Renderers](Renderers) — placement, direction, texture/structure pickers, biome tint, and the looked-at block's position. None of these render anything by themselves.
 
+> The block images below are approximate mockups (generated from each block's actual definition, not real screenshots) — useful for seeing every field at a glance, but MCreator's real rendering will differ in exact styling.
+
 ---
 
 ## Overlay Placement
 
-![Overlay placement block](images/blocks/overlay-placement.png)
+![Overlay placement block](images/blocks/overlay-placement.svg)
 
 ```
 Overlay placement %placement
@@ -26,7 +28,7 @@ Left placements align the content's left edge, center placements center it, righ
 
 ## Direction Helpers
 
-![Direction helper blocks](images/blocks/direction-helpers.png)
+![Direction helper blocks](images/blocks/direction-helpers.svg)
 
 Four blocks, each taking a `Direction` (`facing`) and returning a `Direction`:
 
@@ -43,7 +45,7 @@ Use `{Front}` on a `side` input for overlays that should always face the player 
 
 ## Texture Selector
 
-![Texture selector block](images/blocks/texture-selector.png)
+![Texture selector block](images/blocks/texture-selector.svg)
 
 ```
 Select %category texture %texture
@@ -55,7 +57,7 @@ Opens MCreator's native, visual texture-picker dialog scoped to a category (bloc
 
 ## Screen Texture Selector
 
-![Screen texture selector block](images/blocks/screen-texture-selector.png)
+![Screen texture selector block](images/blocks/screen-texture-selector.svg)
 
 ```
 Screen texture %texture
@@ -67,7 +69,7 @@ Same picker mechanism as **Texture Selector**, scoped specifically to GUI/screen
 
 ## Texture ↔ Text Conversion
 
-![Texture to text and text to texture blocks](images/blocks/texture-text-conversion.png)
+![Texture to text and text to texture blocks](images/blocks/texture-text-conversion.svg)
 
 Two blocks for round-tripping between the `Texture` datatype and plain resource-location strings:
 
@@ -82,7 +84,7 @@ Useful when a texture needs to be computed at runtime (e.g. built from a variabl
 
 ## Structure Selector
 
-![Structure selector block](images/blocks/structure-selector.png)
+![Structure selector block](images/blocks/structure-selector.svg)
 
 ```
 Structure %structure
@@ -94,7 +96,7 @@ A double-click picker (like the texture selector) listing every `.nbt` structure
 
 ## Biome Tint
 
-![Biome tint block](images/blocks/biome-tint.png)
+![Biome tint block](images/blocks/biome-tint.svg)
 
 ```
 Biome %channel tint
@@ -110,7 +112,7 @@ Typical uses: tint a texture overlay on a water-adjacent block to match the surr
 
 ## Position Vector of Looked-At Block
 
-![Looked-at block vector block](images/blocks/looked-at-block-vector.png)
+![Looked-at block vector block](images/blocks/looked-at-block-vector.svg)
 
 ```
 Position vector of block player is looking at

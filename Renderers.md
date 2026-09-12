@@ -2,11 +2,13 @@
 
 Every block on this page renders something on the Block Overlay element's target block and lives in the **Renderers** toolbox subcategory. None of them need coordinate inputs — the target block's position is supplied automatically. Most read a `placement`/`side` pair from the [Utils](Utils) blocks; see that page for the 3×3 anchor grid and direction helpers.
 
+> The block images below are approximate mockups (generated from each block's actual definition, not real screenshots) showing external-inputs layout with example values plugged in — useful for seeing every field at a glance, but MCreator's real rendering will differ in exact styling.
+
 ---
 
 ## Render Text
 
-![Render text block](images/blocks/render-text.png)
+![Render text block](images/blocks/render-text.svg)
 
 ```
 Render text %text at %placement on %side face color %color scale %scale transparency %transparency padding %padding on shape bounds %bounds
@@ -27,7 +29,7 @@ Render text %text at %placement on %side face color %color scale %scale transpar
 
 ## Render Number
 
-![Render number block](images/blocks/render-number.png)
+![Render number block](images/blocks/render-number.svg)
 
 Identical layout to **Render text**, but takes a `Number` and a `decimals` input controlling how many digits after the decimal point to show. Useful for live readouts (e.g. `Energy: 4200`).
 
@@ -35,7 +37,7 @@ Identical layout to **Render text**, but takes a `Number` and a `decimals` input
 
 ## Render Item
 
-![Render item block](images/blocks/render-item.png)
+![Render item block](images/blocks/render-item.svg)
 
 ```
 Render item %item at %placement on %side face scale %scale angle x %angle_x y %angle_y z %angle_z thickness %thickness transparency %transparency padding %padding on shape bounds %bounds
@@ -47,7 +49,7 @@ Renders a static 3D item graphic anchored to a placement/side. `angle x/y/z` rot
 
 ## Render Variable Item
 
-![Render variable item block](images/blocks/render-variable-item.png)
+![Render variable item block](images/blocks/render-variable-item.svg)
 
 ```
 Render variable item %item at %placement on %side face value %value distance from center %distance bob height %bob_height spin speed %spin_speed padding %padding
@@ -59,7 +61,7 @@ A spinning, bobbing item where `value` (`0`–`1`) drives its scale — handy fo
 
 ## Render Spinning Item
 
-![Render spinning item block](images/blocks/render-spinning-item.png)
+![Render spinning item block](images/blocks/render-spinning-item.svg)
 
 ```
 Render spinning item %item at %placement on %side face scale %scale bob height %bob_height spin speed %spin_speed padding %padding y-offset %offset_y
@@ -71,7 +73,7 @@ Like **Render item**, but continuously rotates around its vertical axis at `spin
 
 ## Render Center Spinning Item
 
-![Render center spinning item block](images/blocks/render-center-spinning-item.png)
+![Render center spinning item block](images/blocks/render-center-spinning-item.svg)
 
 ```
 Render center spinning item %item scale %scale rotation x %angle_x y %angle_y z %angle_z bob height %bob_height spin speed %spin_speed padding %padding y-offset %offset_y
@@ -83,7 +85,7 @@ A specialized spinner that always renders at the block's center regardless of pl
 
 ## Render Block Texture
 
-![Render block texture block](images/blocks/render-block-texture.png)
+![Render block texture block](images/blocks/render-block-texture.svg)
 
 ```
 Render block texture %texture side %block_side at %placement on %side face scale %scale color %color use color %use_color transparency %transparency padding %padding y-offset %offset_y on shape bounds %bounds
@@ -95,7 +97,7 @@ Renders a workspace **Texture** (see [Utils § Texture Selector](Utils#texture-s
 
 ## Render Screen Texture
 
-![Render screen texture block](images/blocks/render-screen-texture.png)
+![Render screen texture block](images/blocks/render-screen-texture.svg)
 
 Same parameter shape as **Render block texture**, but its texture input comes from the [Screen Texture Selector](Utils#screen-texture-selector) — GUI/screen textures rather than block/item/entity textures.
 
@@ -103,7 +105,7 @@ Same parameter shape as **Render block texture**, but its texture input comes fr
 
 ## Render Precise Text
 
-![Render precise text block](images/blocks/render-precise-text.png)
+![Render precise text block](images/blocks/render-precise-text.svg)
 
 ```
 Render precise text %text on %side face at x %coord_x y %coord_y alignment %alignment color %color scale %scale transparency %transparency padding %padding on shape bounds %bounds
@@ -115,7 +117,7 @@ Like **Render text**, but positioned with explicit `x`/`y` pixel coordinates on 
 
 ## Render Crop Overlay
 
-![Render crop overlay block](images/blocks/render-crop-overlay.png)
+![Render crop overlay block](images/blocks/render-crop-overlay.svg)
 
 ```
 Render crop overlay %crop percentage complete %percentage (0 to 1) y-offset %offset_y scale %scale on shape bounds %bounds
@@ -127,7 +129,7 @@ Takes a seed/stem/crop item (wheat seeds, pumpkin seeds, melon seeds, carrots, s
 
 ## Render Tree Overlay
 
-![Render tree overlay block](images/blocks/render-tree-overlay.png)
+![Render tree overlay block](images/blocks/render-tree-overlay.svg)
 
 ```
 Render tree overlay %tree percentage complete %percentage (0 to 1) y-offset %offset_y scale %scale on shape bounds %bounds
@@ -139,7 +141,7 @@ The single-block counterpart of the tree structure overlay below — takes a sap
 
 ## Render Tree Structure Overlay
 
-![Render tree structure overlay block](images/blocks/render-tree-structure-overlay.png)
+![Render tree structure overlay block](images/blocks/render-tree-structure-overlay.svg)
 
 ```
 Render tree structure overlay %structure percentage %percentage (0 to 1) growth mode %growth_mode y-offset %offset_y scale %scale spin speed %spin_speed (degrees/sec, 0 = no spin) on shape bounds %bounds
@@ -162,7 +164,7 @@ The hologram centers itself on the target block regardless of how lopsided the t
 
 ## Render Entity Overlay
 
-![Render entity overlay block](images/blocks/render-entity-overlay.png)
+![Render entity overlay block](images/blocks/render-entity-overlay.svg)
 
 ```
 Render entity overlay %spawn_egg percentage %percentage (0 to 1) y-offset %offset_y scale %scale spin speed %spin_speed (degrees/sec, 0 = no spin) on shape bounds %bounds animation %animation
@@ -186,7 +188,7 @@ Only one preview entity is created per entity type and reused across every overl
 
 ## Render Target Block Outline
 
-![Render target block outline block](images/blocks/render-outline.png)
+![Render target block outline block](images/blocks/render-outline.svg)
 
 ```
 Render target block outline color %color line width %width width units %width_units transparency %transparency through walls %through_walls on shape bounds %bounds pulse %pulse rainbow %rainbow glow %glow wave %wave marquee %marquee wave phase %wave_phase speed %speed intensity %intensity marquee speed %marquee_speed glow color %glow_color wave color %wave_color glow falloff %glow_falloff

@@ -2,11 +2,13 @@
 
 Dev-time tools for building the `.nbt` structure files that [Render Tree Structure Overlay](Renderers#render-tree-structure-overlay) renders. These are **not** meant to ship as part of normal gameplay logic — wire them into a **Command** element you create yourself (e.g. `/generatetrees`), since these blocks take explicit `x`/`y`/`z` inputs rather than an implicit target block (a command has no inherent target block).
 
+> The block images below are approximate mockups (generated from each block's actual definition, not real screenshots) — useful for seeing every field at a glance, but MCreator's real rendering will differ in exact styling.
+
 ---
 
 ## Grow Tree From (via bonemeal)
 
-![Grow tree via bonemeal block](images/blocks/grow-tree-via-bonemeal.png)
+![Grow tree via bonemeal block](images/blocks/grow-tree-via-bonemeal.svg)
 
 ```
 Grow tree from %sapling at x %pos_x y %pos_y z %pos_z max bonemeal attempts %max_attempts
@@ -18,7 +20,7 @@ Places the given sapling/fungus/propagule item and repeatedly applies the same g
 
 ## Capture Tree Structure
 
-![Capture tree structure block](images/blocks/capture-tree-structure.png)
+![Capture tree structure block](images/blocks/capture-tree-structure.svg)
 
 ```
 Capture tree structure at x %pos_x y %pos_y z %pos_z radius %radius height %height save as %structure_name
@@ -30,7 +32,7 @@ Saves a `(radius*2+1)`-square region centered on x/z, starting at y, as a `.nbt`
 
 ## Clear Tree Area
 
-![Clear tree area block](images/blocks/clear-tree-area.png)
+![Clear tree area block](images/blocks/clear-tree-area.svg)
 
 ```
 Clear tree area at x %pos_x y %pos_y z %pos_z radius %radius height %height
@@ -42,7 +44,7 @@ Sets every block in the same region **Capture Tree Structure** would use back to
 
 ## List All Tree Sapling Items
 
-![List all tree sapling items block](images/blocks/list-all-tree-sapling-items.png)
+![List all tree sapling items block](images/blocks/list-all-tree-sapling-items.svg)
 
 ```
 List all tree sapling items
@@ -54,7 +56,7 @@ Scans the item registry for everything that grows into a tree: any block extendi
 
 ## Auto-Capture All Tree Structures
 
-![Auto-capture all tree structures block](images/blocks/auto-capture-all-tree-structures.png)
+![Auto-capture all tree structures block](images/blocks/auto-capture-all-tree-structures.svg)
 
 ```
 Auto-capture all tree structures at x %pos_x y %pos_y z %pos_z radius %radius height %height max bonemeal attempts %max_attempts
